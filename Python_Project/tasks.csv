@@ -1,0 +1,53 @@
+Task ID,Task Name,Category,Priority,Due Date,Status,Created Date,Completion Date
+101,SQL Submittion,Work,Low,01-12-2026,Completed,04-12-2026,04-12-2026
+102,Revise Python,Study,Medium,06-12-2026,Completed,04-12-2026,04-12-2026
+103,Practice Python Loops,Study,High,05-12-2026,Pending,04-12-2026,
+104,Learn Pandas Library,Study,Medium,08-12-2026,Pending,04-12-2026,
+105,Complete SQL Practice,Study,High,07-12-2026,Pending,04-12-2026,
+106,Prepare for Python,Study,High,09-12-2026,Pending,04-12-2026,
+107,Read Data Notes,Study,Low,10-12-2026,Completed,04-12-2026,12-12-2026
+108,Practice HTML and CSS,Study,Medium,08-12-2026,Pending,04-12-2026,
+109,Complete Homework,Study,High,06-12-2026,Pending,04-12-2026,
+110,Revise OOP Concepts,Study,Medium,11-12-2026,Pending,04-12-2026,
+111,Build Task Manager,Study,High,12-12-2026,Pending,04-12-2026,
+112,Learn CSV File,Study,Medium,10-12-2026,Completed,04-12-2026,09-12-2026
+113,Practice Exception,Study,Low,13-12-2026,Pending,04-12-2026,
+114,Complete Data Lab,Study,High,14-12-2026,Pending,04-12-2026,
+115,Revise SQL Joins,Study,Medium,15-12-2026,Pending,04-12-2026,
+116,Organize Materials,Personal,Low,07-12-2026,Completed,04-12-2026,08-12-2026
+117,Clean Study Table,Personal,Low,05-12-2026,Pending,04-12-2026,
+118,Arrange College Notes,Personal,Medium,09-12-2026,Pending,04-12-2026,
+119,Buy New Notebook,Personal,Low,08-12-2026,Pending,04-12-2026,
+120,Update Daily Planner,Personal,Medium,06-12-2026,Pending,04-12-2026,
+121,Organize Laptop Files,Personal,Medium,11-12-2026,Completed,04-12-2026,20-12-2026
+122,Backup Documents,Personal,High,10-12-2026,Pending,04-12-2026,
+123,Plan Weekly Schedule,Personal,Medium,07-12-2026,Pending,04-12-2026,
+124,Organize Desktop,Personal,Low,12-12-2026,Completed,04-12-2026,12-12-2026
+125,Update Personal,Personal,High,16-12-2026,Pending,04-12-2026,
+126,Complete Project,Work,High,13-12-2026,Pending,04-12-2026,
+127,Create Project README,Work,Medium,10-12-2026,Pending,04-12-2026,
+128,Upload Project,Work,High,14-12-2026,Completed,10-12-2026,19-12-2026
+129,Test Task Manager,Work,High,09-12-2026,Pending,04-12-2026,
+130,Fix Python Project,Work,High,11-12-2026,Pending,04-12-2026,
+131,Improve Project Menu,Work,Medium,15-12-2026,Pending,04-12-2026,
+132,Add Search,Work,High,16-12-2026,Pending,04-12-2026,
+133,Prepare Project,Work,High,18-12-2026,Completed,04-12-2026,11-12-2026
+134,Review Project Code,Work,Medium,17-12-2026,Pending,04-12-2026,
+135,Complete Project,Work,High,19-12-2026,Pending,04-12-2026,
+136,Practice Morning Yoga,Health,Medium,05-12-2026,Completed,04-12-2026,05-12-2026
+137,Drink Enough Water,Health,Low,05-12-2026,Pending,04-12-2026,
+138,Go for Evening Walk,Health,Medium,06-12-2026,Completed,04-12-2026,05-12-2026
+139,Follow Skincare,Health,Low,05-12-2026,Pending,04-12-2026,
+140,Maintain Healthy Sleep,Health,High,07-12-2026,Pending,04-12-2026,
+141,Exercise for Thirty,Health,Medium,08-12-2026,Completed,04-12-2026,07-12-2026
+142,Prepare Healthy,Health,Low,06-12-2026,Completed,04-12-2026,09-12-2026
+143,Take Regular Study,Health,Low,09-12-2026,Pending,04-12-2026,
+144,Practice Meditation,Health,Medium,10-12-2026,Pending,04-12-2026,
+145,Maintain Daily Health,Health,Medium,12-12-2026,Pending,04-12-2026,
+146,Explore New Python,Other,Medium,15-12-2026,Completed,04-12-2026,13-12-2026
+147,Research AI,Other,High,17-12-2026,Pending,04-12-2026,
+148,Learn Git and GitHub,Other,Medium,14-12-2026,Pending,04-12-2026,
+149,Watch Python Tutorial,Other,Low,11-12-2026,Pending,04-12-2026,
+150,Explore Data Science,Other,Medium,12-12-2026,Completed,14-12-2026,09-12-2026
+151,Play games,Other,Low,02-12-2026,Pending,02-12-2026,
+152,Go For Shopping,Other,Low,12-10-2026,Completed,04-12-2026,05-12-2026

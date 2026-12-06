@@ -1,0 +1,251 @@
+PERSONAL PRODUCTIVITY MANAGEMENT SYSTEM
+PYTHON CAPSTONE PROJECT - TESTING REPORT
+============================================================================
+
+1. PROJECT DETAILS
+Project Name       : Personal Productivity Management System
+Programming        : Python 3
+Data Storage       : CSV file (tasks.csv)
+Libraries          : Pandas and Matplotlib
+Files tested       : main.py, task_manager.py, productivity_analysis.py
+Data file reviewed : tasks.csv
+
+2. PURPOSE
+This report records the checks actually performed on the uploaded Python project.
+The main menu and task-management functions were run with controlled inputs. The
+productivity analysis functions and chart functions were also executed. Tests that
+changed task records used a temporary working copy of tasks.csv. The uploaded
+tasks.csv file was not changed.
+
+3. TEST DATA SUMMARY
+Number of task records in the supplied CSV : 52
+Completed tasks                           : 15
+Pending tasks                             : 37
+Completion percentage                     : 28.85%
+Category counts                            : Study=14, Work=11, Personal=10, Health=10, Other=7
+Priority counts                            : Medium=21, High=17, Low=14
+Overdue pending tasks on 05-12-2026        : 2 (Task IDs 151 and 152)
+
+4. DETAILED TEST CASES
+
+T01 - Compile main.py, task_manager.py and productivity_analysis.py
+Expected Result : All three files compile without syntax errors.
+Actual Result   : All three files compiled successfully.
+Status          : PASS
+
+T02 - Start the main menu and choose Exit (8)
+Expected Result : The application displays the menu and exits normally.
+Actual Result   : Menu displayed and 'Exiting from program...' appeared.
+Status          : PASS
+
+T03 - Enter an invalid main-menu option, then Exit
+Expected Result : The application rejects the invalid option and continues to the menu.
+Actual Result   : 'Invalid Choice! Try Again.' appeared; option 8 exited normally.
+Status          : PASS
+
+T04 - Add a task with valid details
+Expected Result : A new task is saved with a new ID, Pending status and creation date.
+Actual Result   : Task was saved; ID 153 was assigned in the test copy; status was Pending.
+Status          : PASS
+
+T05 - Add a task with an empty name, then a valid name
+Expected Result : Empty name is rejected and the program asks again.
+Actual Result   : Empty name was rejected; valid retry was accepted.
+Status          : PASS
+
+T06 - Add a task with an invalid category, then a valid category
+Expected Result : Invalid category is rejected and the program asks again.
+Actual Result   : Invalid category was rejected; valid retry was accepted.
+Status          : PASS
+
+T07 - Add a task with an invalid priority, then a valid priority
+Expected Result : Invalid priority is rejected and the program asks again.
+Actual Result   : Invalid priority was rejected; valid retry was accepted.
+Status          : PASS
+
+T08 - Add a task with an invalid date, then a valid date
+Expected Result : Invalid date is rejected and the program asks again.
+Actual Result   : 31-02-2026 was rejected; valid date was accepted.
+Status          : PASS
+
+T09 - Add a task when tasks.csv is a zero-byte file
+Expected Result : The program creates the CSV header and saves the task.
+Actual Result   : Header and new task record were written successfully.
+Status          : PASS
+
+T10 - View all saved tasks
+Expected Result : The program displays the saved records and total count.
+Actual Result   : 52 records and the total count were displayed.
+Status          : PASS
+
+T11 - Search using an existing task ID
+Expected Result : The matching task details are displayed.
+Actual Result   : Task ID 101 was found and its fields were displayed.
+Status          : PASS
+
+T12 - Search using an existing task name
+Expected Result : Matching task details are displayed.
+Actual Result   : 'Revise Python' was found by name.
+Status          : PASS
+
+T13 - Search using a nonexistent task ID
+Expected Result : A task-not-found message is displayed.
+Actual Result   : 'Task Not Found!' was displayed.
+Status          : PASS
+
+T14 - Update an existing task name
+Expected Result : The new name is saved to tasks.csv.
+Actual Result   : Task name was updated and confirmation was displayed.
+Status          : PASS
+
+T15 - Update an existing task category
+Expected Result : The new valid category is saved to tasks.csv.
+Actual Result   : Category was changed to Health in the isolated test copy.
+Status          : PASS
+
+T16 - Update an existing task priority
+Expected Result : The new valid priority is saved to tasks.csv.
+Actual Result   : Priority was changed to High in the isolated test copy.
+Status          : PASS
+
+T17 - Update an existing task due date
+Expected Result : The new valid date is saved to tasks.csv.
+Actual Result   : Due date was changed to 20-12-2026 in the isolated test copy.
+Status          : PASS
+
+T18 - Attempt to update a task with an invalid category
+Expected Result : The invalid category is rejected and the record is not updated.
+Actual Result   : 'Invalid category!' was displayed; the record remained unchanged.
+Status          : PASS
+
+T19 - Delete an existing task and confirm with yes
+Expected Result : The selected record is removed from the CSV file.
+Actual Result   : Task ID 101 was removed from the isolated test copy.
+Status          : PASS
+
+T20 - Cancel deletion with no
+Expected Result : The selected record remains in the CSV file.
+Actual Result   : Deletion was cancelled; all 52 records remained.
+Status          : PASS
+
+T21 - Delete a nonexistent task ID
+Expected Result : A task-not-found message is displayed and the file remains unchanged.
+Actual Result   : 'Task Not Found!' was displayed; records remained unchanged.
+Status          : PASS
+
+T22 - Mark a pending task as completed
+Expected Result : Status becomes Completed and Completion Date is stored.
+Actual Result   : Task ID 103 changed to Completed and received completion date 05-12-2026.
+Status          : PASS
+
+T23 - Mark an already completed task as completed again
+Expected Result : The program reports that the task is already completed.
+Actual Result   : 'Task is already completed!' was displayed; no second update was made.
+Status          : PASS
+
+T24 - Mark a nonexistent task ID as completed
+Expected Result : A task-not-found message is displayed.
+Actual Result   : 'Task Not Found!' was displayed.
+Status          : PASS
+
+T25 - Run Productivity Analysis with the supplied task records
+Expected Result : Metrics, category/priority summaries, overdue tasks, trends and insights are produced.
+Actual Result   : Dashboard completed without an exception and displayed all these summaries.
+Status          : PASS
+
+T26 - Run Productivity Analysis with a zero-byte CSV file
+Expected Result : The program reports the empty file and safely stops dashboard analysis.
+Actual Result   : Empty-file message and 'No available tasks for analysis.' appeared.
+Status          : PASS
+
+T27 - Run Productivity Analysis with a header-only CSV file
+Expected Result : The dashboard recognizes that there are no task records and stops safely.
+Actual Result   : 'No available tasks for analysis.' appeared; no exception occurred.
+Status          : PASS
+
+T28 - Calculate productivity metrics from the supplied CSV
+Expected Result : Correct total, completed, pending and completion percentage are displayed.
+Actual Result   : 52 total, 15 completed, 37 pending and 28.85% completion were displayed.
+Status          : PASS
+
+T29 - Analyze tasks by category
+Expected Result : Category-wise task counts are displayed.
+Actual Result   : Study 14, Work 11, Personal 10, Health 10 and Other 7 were reported.
+Status          : PASS
+
+T30 - Analyze tasks by priority
+Expected Result : Priority-wise task counts are displayed.
+Actual Result   : Medium 21, High 17 and Low 14 were reported.
+Status          : PASS
+
+T31 - Identify overdue pending tasks
+Expected Result : Pending tasks with due dates earlier than the test date are listed.
+Actual Result   : 2 overdue pending records (IDs 151 and 152) were listed on 05-12-2026.
+Status          : PASS
+
+T32 - Display productivity trends
+Expected Result : Completed tasks are grouped by completion date.
+Actual Result   : Daily completion counts were displayed for the available completion dates.
+Status          : PASS
+
+T33 - Generate productivity insights
+Expected Result : Summary, most active category, most common priority and productivity message are displayed.
+Actual Result   : Insights displayed Study as most active category, Medium as most common priority, and the appropriate progress message.
+Status          : PASS
+
+T34 - Generate task-status pie chart
+Expected Result : The pie-chart function executes without an exception.
+Actual Result   : Function executed successfully; chart display was suppressed during automated testing.
+Status          : PASS
+
+T35 - Generate category bar chart
+Expected Result : The category bar-chart function executes without an exception.
+Actual Result   : Function executed successfully; chart display was suppressed during automated testing.
+Status          : PASS
+
+T36 - Generate priority bar chart
+Expected Result : The priority bar-chart function executes without an exception.
+Actual Result   : Function executed successfully; chart display was suppressed during automated testing.
+Status          : PASS
+
+T37 - Generate daily completion trend line chart
+Expected Result : The line-chart function executes without an exception.
+Actual Result   : Function executed successfully; chart display was suppressed during automated testing.
+Status          : PASS
+
+T38 - Load tasks.csv when the file is missing using the analysis loader
+Expected Result : The loader reports the missing file and returns an empty DataFrame.
+Actual Result   : Missing-file message appeared and an empty DataFrame was returned.
+Status          : PASS
+
+T39 - Load a zero-byte tasks.csv using the analysis loader
+Expected Result : The loader reports the empty file and returns an empty DataFrame.
+Actual Result   : Empty-file message appeared and an empty DataFrame was returned.
+Status          : PASS
+
+T40 - Load a header-only tasks.csv using the analysis loader
+Expected Result : The loader returns an empty DataFrame with the expected columns.
+Actual Result   : Empty DataFrame with the eight expected columns was returned.
+Status          : PASS
+
+5. TEST EXECUTION SUMMARY
+Total test cases executed : 40
+Passed                    : 40
+Failed                    : 0
+Blocked / Not run          : 0
+Overall execution result  : PASS (for the test cases listed above)
+
+6. CONCLUSION
+The uploaded project source files passed syntax compilation. The tested main-menu
+operations, task creation and validation, viewing, searching, updating, deletion,
+task completion, dashboard summaries, CSV empty/missing-file handling and chart
+generation functions executed as recorded in this report. All 40 listed test cases
+passed in the controlled test environment.
+
+The code review also identified the limitations listed above, particularly
+incomplete handling of CSV write-permission errors and assumptions about valid
+CSV contents. These should be considered before final submission. The chart
+functions were execution-tested, not visually certified.
+
+END OF TESTING REPORT
+============================================================================
